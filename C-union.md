@@ -7,8 +7,8 @@ typedef union {
   struct {
     char head[2];
     unsigned short seq;
-    char mtype;
-    char mflag;
+    char pType;
+    char pFlag;
     unsigned short length;
     char crc16[2];
     char tail;
